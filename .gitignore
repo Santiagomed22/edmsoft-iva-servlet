@@ -1,0 +1,4 @@
+target/
+*.war
+node_modules/
+.vscode/
