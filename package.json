@@ -1,0 +1,11 @@
+{
+  "name": "edmsoft-iva-servlet",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/main/frontend/input.css -o ./src/main/webapp/assets/css/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
